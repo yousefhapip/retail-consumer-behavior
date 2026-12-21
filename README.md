@@ -47,7 +47,7 @@ The SQL examples use customer records. The simulation scenarios are illustrative
 
 Clothing and Accessories account for about 76% of recorded purchase amounts. The top 10% of customers account for 35.3% of estimated annual value. These patterns suggest areas for further testing.
 
-Read [Insights and Recommendations](INSIGHTS.md) for the findings, proposed actions and limitations. A draft [LinkedIn post](LinkedIn-Post.md) is also included.
+Read [Insights and Recommendations](INSIGHTS.md) for the findings, proposed actions and limitations.
 
 ## Power BI pages
 
